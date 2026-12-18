@@ -1,14 +1,12 @@
-Senior Software Engineer specializing in full-stack product development, applied machine learning, and reliable cloud infrastructure. I enjoy taking ambitious features from ambiguous idea to production — especially when they combine product thinking, systems design, and measurable customer impact.
+<a href="https://emmons.club"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Matt Emmons — Senior Software Engineer — Full-stack / Applied ML / LLM tooling / Cloud infrastructure"></picture></a>
 
-## What I Do
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — 136 contributions in the last year; top languages: TypeScript 42.2%, Go 37.6%, Python 13.5%, HCL 2.3%, C# 2.3%, Shell 0.9%; Commits 120; Pull requests 1; Repositories 22"></picture>
 
-- **AI & LLM applications:** RAG-powered support agents, knowledge platforms, and LLM tooling
-- **Full-stack engineering:** React frontends backed by Go, Python, and TypeScript services
-- **Applied ML:** NLP, entity resolution, model serving, and production ML pipelines
-- **Cloud & infrastructure:** AWS, Docker, CI/CD, and automated deployment workflows
-- **Operational excellence:** automated testing, observability, and long-term maintainability
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects"></picture>
+<a href="https://github.com/fantods/sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sentinel-dark.svg"><img src="assets/tile-sentinel-light.svg" width="50%" alt="sentinel — LLM gateway &amp; telemetry, Go"></picture></a><a href="https://github.com/fantods/yaah"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-yaah-dark.svg"><img src="assets/tile-yaah-light.svg" width="50%" alt="yaah — Agent harness, Go"></picture></a>
+<a href="https://github.com/fantods/auto-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-auto-flow-dark.svg"><img src="assets/tile-auto-flow-light.svg" width="50%" alt="auto-flow — Durable workflows, Python"></picture></a><a href="https://github.com/fantods/gjq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-gjq-dark.svg"><img src="assets/tile-gjq-light.svg" width="50%" alt="gjq — JSON query CLI, Go"></picture></a>
+<a href="https://github.com/fantods/local-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-local-agent-dark.svg"><img src="assets/tile-local-agent-light.svg" width="50%" alt="local-agent — On-device agent, Python"></picture></a><a href="https://github.com/fantods/magic-crm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-magic-crm-dark.svg"><img src="assets/tile-magic-crm-light.svg" width="50%" alt="magic-crm — Schema-evolving CRM, TypeScript"></picture></a>
 
-## Contact
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — AI &amp; LLM: RAG agents, knowledge platforms, LLM tooling / Full-stack: React, TypeScript, Go, Python / Applied ML: NLP, entity resolution, model serving, ML pipelines / Cloud: AWS, Docker, CI/CD, automated deploys / Operations: Testing, observability, maintainability"></picture>
 
-- Email: [matt@emmons.club](mailto:matt@emmons.club)
-- Location: Toronto, Ontario
+<p align="center"><a href="https://emmons.club">emmons.club</a> &nbsp;·&nbsp; <a href="mailto:matt@emmons.club">matt@emmons.club</a> &nbsp;·&nbsp; Toronto</p>

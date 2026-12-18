@@ -1,0 +1,69 @@
+{
+  "login": "fantods",
+  "name": "Matt Emmons",
+  "role": "Senior Software Engineer",
+  "focus": [
+    "Full-stack",
+    "Applied ML",
+    "LLM tooling",
+    "Cloud infrastructure"
+  ],
+  "location": "Toronto",
+  "site": "emmons.club",
+  "email": "matt@emmons.club",
+  "projects": [
+    {
+      "name": "sentinel",
+      "category": "LLM gateway & telemetry"
+    },
+    {
+      "name": "yaah",
+      "category": "Agent harness"
+    },
+    {
+      "name": "auto-flow",
+      "category": "Durable workflows"
+    },
+    {
+      "name": "gjq",
+      "category": "JSON query CLI"
+    },
+    {
+      "name": "local-agent",
+      "category": "On-device agent"
+    },
+    {
+      "name": "magic-crm",
+      "category": "Schema-evolving CRM"
+    }
+  ],
+  "skills": [
+    [
+      "AI & LLM",
+      "RAG agents, knowledge platforms, LLM tooling"
+    ],
+    [
+      "Full-stack",
+      "React, TypeScript, Go, Python"
+    ],
+    [
+      "Applied ML",
+      "NLP, entity resolution, model serving, ML pipelines"
+    ],
+    [
+      "Cloud",
+      "AWS, Docker, CI/CD, automated deploys"
+    ],
+    [
+      "Operations",
+      "Testing, observability, maintainability"
+    ]
+  ],
+  "ignore_languages": [
+    "Jupyter Notebook",
+    "HTML",
+    "CSS",
+    "Dockerfile",
+    "Makefile"
+  ]
+}
