@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Build the profile README cards (assets/*-{dark,light}.svg) and README.md from readme/content.json and the GitHub API."""
-import datetime as dt
 import json
 import os
 import pathlib
@@ -51,7 +50,7 @@ query($login: String!) {
     contributionsCollection {
       totalCommitContributions
       totalPullRequestContributions
-      contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
+      contributionCalendar { totalContributions }
     }
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
       totalCount
@@ -112,7 +111,6 @@ def github(t, user):
     cc = user["contributionsCollection"]
     cal = cc["contributionCalendar"]
     repos = user["repositories"]
-    weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in cal["weeks"]]
     stars = sum(r["stargazerCount"] for r in repos["nodes"])
     langs = {}
     for r in repos["nodes"]:
@@ -126,22 +124,10 @@ def github(t, user):
     out = [text(PAD, 64, "GitHub", 30, t["text"], weight=600), text(W - PAD, 64, f"@{CONTENT['login']}", 15, t["muted"], MONO, anchor="end"), rule(92, t)]
     out += [text(PAD, 132, "Contributions in the last year", 17, t["muted"]), text(W - PAD, 132, f"{cal['totalContributions']:,}", 17, t["text"], MONO, anchor="end")]
 
-    base, height = 270, 110
-    peak = max(weeks) or 1
-    step = (W - 2 * PAD) / len(weeks)
-    for i, n in enumerate(weeks):
-        h = max(2, round(height * n / peak))
-        fill = t["accent"] if n == peak else t["bar"] if n == 0 else t["muted"]
-        out.append(f'<rect class="up" style="animation-delay:{i * 0.008:.3f}s" x="{PAD + i * step + 1:.1f}" y="{base - h}" width="{step - 2:.1f}" height="{h}" rx="1.5" fill="{fill}"/>')
-    seen = set()
-    for i, w in enumerate(cal["weeks"]):
-        d = dt.date.fromisoformat(w["contributionDays"][0]["date"])
-        if d.day <= 7 and d.month not in seen and i < len(weeks) - 2:
-            seen.add(d.month)
-            out.append(text(f"{PAD + i * step:.1f}", base + 26, d.strftime("%b"), 12, t["muted"], MONO))
-    out.append(rule(base + 46, t))
+    out.append(rule(160, t))
 
-    y = base + 88
+    y = 202
+
     out.append(text(PAD, y, "Top languages", 17, t["muted"]))
     col_w = (W - 2 * PAD - 40) / 2
     for i, (name, size) in enumerate(top):
